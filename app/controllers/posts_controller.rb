@@ -1,5 +1,5 @@
 class PostsController < ApplicationController
       def index
-        @posts = "Hello, this is a manual resource!"
+        @posts = "Post 1 from controller "
       end
 end
